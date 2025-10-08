@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+Hello from the feature branch and main
+=======
+Hello from the feature branch
+>>>>>>> feature/conflict
